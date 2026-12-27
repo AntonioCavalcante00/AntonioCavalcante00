@@ -1,19 +1,19 @@
 # Antonio Cavalcante
 
-## Sobre mim
+## About me
 
-Sou desenvolvedor de software e moro no Ceará, Brasil. Crio aplicações web com
-React, Next.js e TypeScript, e também ferramentas de código aberto para o dia a
-dia de quem programa.
+I'm a software developer based in Ceará, Brazil. I build web applications with
+React, Next.js and TypeScript, as well as open source tools that help developers in
+their daily work.
 
-Uso IA, como o Claude Code, para desenvolver mais rápido, e reviso e testo o que
-publico.
+I use AI tools such as Claude Code to work faster, and I review and test what I
+publish.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/antonio-cavalcante-b3bb15250)
-[![E-mail](https://img.shields.io/badge/E--mail-30363D?style=flat-square)](mailto:contatodevantoniocavalcant@gmail.com)
+[![Email](https://img.shields.io/badge/Email-30363D?style=flat-square)](mailto:contatodevantoniocavalcant@gmail.com)
 
-## Tecnologias
+## Technologies
 
-**Front-end:** JavaScript, TypeScript, React, Next.js\
-**Back-end:** Node.js, Express, MySQL\
-**Ferramentas:** Git, GitHub, Docker, Claude Code
+**Front end:** JavaScript, TypeScript, React, Next.js\
+**Back end:** Node.js, Express, MySQL\
+**Tools:** Git, GitHub, Docker, Claude Code
